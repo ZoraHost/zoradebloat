@@ -1,0 +1,21 @@
+{
+  "120363430782858092@g.us": {
+    "antilink": false,
+    "antitoxic": false,
+    "antispam": false,
+    "action": "delete",
+    "maxWarn": 3,
+    "warn": {
+      "6283133578461@s.whatsapp.net": 1
+    }
+  },
+  "120363427844893064@g.us": {
+    "antilink": true,
+    "antitoxic": false,
+    "antispam": false,
+    "action": "delete",
+    "maxWarn": 3,
+    "warn": {},
+    "antilinkType": "wa"
+  }
+}

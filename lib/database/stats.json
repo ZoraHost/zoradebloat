@@ -1,0 +1,155 @@
+{
+  "commands": {
+    "menu": 20,
+    "sec": 1,
+    "antilink": 9,
+    "get": 1,
+    "gitclone": 4,
+    "add": 2,
+    "swm": 5,
+    "saudio": 6,
+    "tourl": 3,
+    "upvidey": 1,
+    "bratvid": 1,
+    "ping": 7,
+    "sc": 5,
+    "bot": 1,
+    "brat": 2,
+    "play": 1,
+    "allmenu": 1,
+    "me": 1,
+    "restart": 4,
+    "addlist": 6,
+    "kick": 1,
+    "fmh": 1,
+    "sa": 1,
+    "202499688517769": 2,
+    "antibot": 3,
+    "afk": 1,
+    "produk": 3,
+    "detailproduk": 1,
+    "kategori": 1,
+    "terlaris": 1,
+    "produkbaru": 1,
+    "stok": 1,
+    "promo": 1,
+    "checkout": 14,
+    "proses": 7,
+    "cancel": 8,
+    "status": 2,
+    "riwayat": 1,
+    "done": 6,
+    "pay": 9,
+    "donr": 1,
+    "list": 12,
+    "myorder": 3,
+    "liet": 1,
+    "payment": 2,
+    "addpay": 3,
+    "fb": 1,
+    "remini": 1,
+    "hd": 1,
+    "ownermenu": 1,
+    "cekid": 1,
+    "cekidch": 1,
+    "brathd": 1,
+    "script": 1,
+    "stats": 3,
+    "tt": 2,
+    "ytmp3": 1,
+    "[!]": 1,
+    "del": 1,
+    "backup": 1
+  },
+  "groups": {
+    "120363427844893064@g.us": {
+      "messages": 232,
+      "commands": 100,
+      "warns": 0,
+      "name": "Nova Bot (TEST)"
+    },
+    "120363430782858092@g.us": {
+      "messages": 204,
+      "commands": 59,
+      "warns": 0,
+      "name": "ZFZ || Main Bot"
+    },
+    "120363360104718478@g.us": {
+      "messages": 1,
+      "commands": 0,
+      "warns": 0,
+      "name": ""
+    },
+    "120363168077173781@g.us": {
+      "messages": 88,
+      "commands": 11,
+      "warns": 0,
+      "name": "ヅBot Community🤖"
+    },
+    "120363415552526726@g.us": {
+      "messages": 25,
+      "commands": 9,
+      "warns": 0,
+      "name": "Nova Bot #RVW"
+    }
+  },
+  "users": {
+    "6282124186488": {
+      "commands": 120,
+      "warns": 0
+    },
+    "6283133578461": {
+      "commands": 2,
+      "warns": 0
+    },
+    "6283824041067": {
+      "commands": 2,
+      "warns": 0
+    },
+    "6285696958343": {
+      "commands": 14,
+      "warns": 0
+    },
+    "62895396943300": {
+      "commands": 1,
+      "warns": 0
+    },
+    "6282355148900": {
+      "commands": 20,
+      "warns": 0
+    },
+    "6287777740256": {
+      "commands": 17,
+      "warns": 0
+    },
+    "6285137434258": {
+      "commands": 1,
+      "warns": 0
+    },
+    "6287772581148": {
+      "commands": 1,
+      "warns": 0
+    },
+    "6285708958732": {
+      "commands": 2,
+      "warns": 0
+    },
+    "6281947707409": {
+      "commands": 1,
+      "warns": 0
+    },
+    "6282213888054": {
+      "commands": 2,
+      "warns": 0
+    },
+    "6285878118142": {
+      "commands": 1,
+      "warns": 0
+    },
+    "6285757657796": {
+      "commands": 1,
+      "warns": 0
+    }
+  },
+  "startedAt": 1795853915093
+}

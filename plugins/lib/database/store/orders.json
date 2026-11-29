@@ -1,0 +1,17 @@
+[
+  {
+    "id": "INV20261129103149",
+    "buyer": "6282124186488@s.whatsapp.net",
+    "buyerName": "Zora",
+    "productId": "LST001",
+    "productName": "Paket Hemat",
+    "price": 25000,
+    "qty": 1,
+    "total": 25000,
+    "status": "done",
+    "createdAt": 1795948309011,
+    "updatedAt": 1795948600084,
+    "paidAt": 1795948536791,
+    "doneAt": 1795948600084
+  }
+]
